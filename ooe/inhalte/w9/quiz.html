@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz – IGT Checker</title>
+<meta name="theme-color" content="#353338">
+<link rel="icon" href="../../symbole/symbol-192.png">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../thema.js"></script>
+<script src="../../freischaltung.js"></script>
+</head>
+<body>
+<header class="leiste">
+  <a class="leiste-knopf" href="../../index.html#/woche/w9" aria-label="Zurück">←</a>
+  <span class="leiste-titel">Woche 9</span>
+  <button class="leiste-knopf" type="button" data-thema-knopf aria-label="Hell oder dunkel">◐</button>
+</header>
+<main class="blatt">
+<div id="quiz"></div>
+</main>
+<script>
+var QUIZ = [
+  { f: "Wie lautet die Formel für die Masse?", a: ["m = ρ : V", "m = ρ · V", "m = ρ + V"], s: "MQ==" },
+  { f: "In welcher Einheit rechnen wir die Dichte?", a: ["kg/m", "dm³/kg", "kg/dm³"], s: "Mg==" },
+  { f: "Welche Dichte hat Wasser?", a: ["1,2 kg/dm³", "7,85 kg/dm³", "10 kg/dm³", "1 kg/dm³"], s: "Mw==" },
+  { f: "Welche Dichte hat Stahl?", a: ["7,85 kg/dm³", "8,96 kg/dm³", "1,2 kg/dm³", "1 kg/dm³"], s: "MA==" },
+  { f: "Welche Dichte hat Kupfer?", a: ["7,85 kg/dm³", "8,96 kg/dm³", "2,7 kg/dm³", "1,2 kg/dm³"], s: "MQ==" },
+  { f: "Wie schwer sind 8 Liter Wasser?", a: ["8 kg", "0,8 kg", "80 kg"], s: "MA==" },
+  { f: "Wie schwer sind 2 dm³ Kupfer?", a: ["15,7 kg", "10,96 kg", "2,4 kg", "17,92 kg"], s: "Mw==" },
+  { f: "Wie berechnest du das Volumen aus Masse und Dichte?", a: ["V = m · ρ", "V = ρ : m", "V = m : ρ"], s: "Mg==" },
+  { f: "Welches Rohr ist bei gleicher Größe am leichtesten?", a: ["Kunststoffrohr", "Stahlrohr", "Kupferrohr"], s: "MA==" },
+  { f: "Du willst die Masse von einem Rohr. Was rechnest du als Erstes?", a: ["Den Umfang vom Rohr", "Den Sägequerschnitt AS", "Die Mantelfläche vom Rohr"], s: "MQ==" }
+];
+</script>
+<script src="../../fortschritt.js"></script>
+<script src="../../quiz.js"></script>
+</body>
+</html>

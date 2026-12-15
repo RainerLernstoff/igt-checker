@@ -155,10 +155,10 @@ self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(DATEIEN); }).then(function () { return self.skipWaiting(); }));
 });
 
-// Alte Versionen wegräumen
+// Alte Versionen wegräumen (nur die eigenen: normale App und Partner-Fassung teilen sich die Adresse)
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (namen) {
-    return Promise.all(namen.filter(function (n) { return n !== VERSION; }).map(function (n) { return caches.delete(n); }));
+    return Promise.all(namen.filter(function (n) { return n.indexOf("vorbereitungskurs-") === 0 && n !== VERSION; }).map(function (n) { return caches.delete(n); }));
   }).then(function () { return self.clients.claim(); }));
 });
 
